@@ -52,7 +52,6 @@ Nguồn dữ liệu Roboflow dùng trong notebook:
 
 Quy ước lớp của mô hình cuối: `0 = fire`, `1 = person`. Một số tập gốc dùng thứ tự khác nên notebook có bước đổi chỉ số lớp; cần kiểm tra `model.names` và `data.yaml` khớp nhau trước khi train.
 
-Trước khi công khai repo, hãy kiểm tra giấy phép của từng bộ dữ liệu.
 
 ## Quy trình huấn luyện
 
