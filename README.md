@@ -35,7 +35,7 @@ Mô hình gốc chưa được đo trên tập này nên chưa có số so sánh
 
 ## Dữ liệu
 
-Ảnh và nhãn **không** nằm trong repo. Tải từ Roboflow bằng tài khoản của bạn (xem mục *Cài đặt*).
+Ảnh và nhãn **không** nằm trong repo. Tôi sẽ cập nhật sớm cho mọi người link nguồn dữ liệu.
 
 | Tập | Train | Valid | Test | Lớp |
 |---|---|---|---|---|
