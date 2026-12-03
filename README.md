@@ -160,7 +160,3 @@ File trọng số (`*.pt`, khoảng 49 MB) không đưa vào repo; nên đăng �
 - Lớp người còn yếu hơn lớp lửa (Recall khoảng 0,47).
 - Notebook là nhật ký thực nghiệm, gồm cả các ô thử nghiệm cũ, nên một số ô phụ thuộc đường dẫn và thứ tự chạy trên Kaggle.
 
-## Tác giả và giấy phép
-
-- Nhóm thực hiện: *[điền tên tác giả / nhóm]*
-- Giấy phép: *[chọn giấy phép]*. Lưu ý thư viện Ultralytics dùng giấy phép AGPL-3.0 (hoặc giấy phép doanh nghiệp), cần cân nhắc khi chọn giấy phép cho mã nguồn.
