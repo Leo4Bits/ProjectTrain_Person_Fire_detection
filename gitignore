@@ -1,0 +1,15 @@
+# model weights, datasets and training outputs (large / regenerable)
+*.pt
+*.onnx
+runs/
+wandb/
+datasets/
+*.zip
+
+# secrets
+.env
+*.key
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
